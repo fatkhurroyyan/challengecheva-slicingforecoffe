@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Fore Coffee</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="Fore-clg.png" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar__logo" style="margin: 0 0 0 135px;"><img src="Logo_fore.png" alt="" height="24px"></div>
+    <div class="navbar__links">
+      <a href="#" class="navbar__link">About</a>
+      <a href="#" class="navbar__link" style="color: #114D3A">Menu</a>
+      <a href="#" class="navbar__link">Store</a>
+      <a href="#" class="navbar__link">Investment</a>
+      <a href="#" class="navbar__link">Career</a>
+      <a href="#" class="navbar__link">Contact Us</a>
+    </div>
+    <div class="navbar__actions">
+      <div class="lang-selector">
+        <img src="Flag_of_Indonesia.svg" class="lang-flag" alt="ID">
+        ID
+      </div>
+      <button class="btn-download">Download App</button>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="hero">
+    <h1 class="hero__title">OUR MENU</h1>
+    <div class="filter-bar-wrapper">
+      <div class="filter-bar">
+        <span class="text-green">Product Service Available</span>
+        <span class="filter-dot"></span>
+        <span class="text-dark">Pick Up</span>
+        <span class="text-dark">+ Delivery</span>
+        <span class="text-dark">+ Coffee Catering</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Sidebar Manual (Hardcoded) -->
+    <aside class="sidebar">
+      <div class="sticky-wrapper">
+        <h3 class="sidebar__title">Categories</h3>
+        <nav class="sidebar__nav">
+          <a href="#americano-series" style="color: #114D3A;">Americano Series</a>
+          <a href="#coffee">Coffee</a>
+          <a href="#coffee-of-the-day">Coffee of The Day</a>
+          <a href="#foreveryone-1l">Foreveryone 1L</a>
+          <a href="#fore-deli">Fore Deli</a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Product Grid Manual (Hardcoded) -->
+    <main class="content">
+
+      <!-- SECTION: Americano Series -->
+      <div id="americano-series" class="section-wrapper">
+        <h2 class="section-title">Americano Series</h2>
+        <div class="product-grid">
+          <!-- Item 1 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #EAE0D5"></div>
+              <img src="Malty-Latte.jpg" alt="Iced Americano" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Americano</h3>
+                <p class="card__desc">Espresso shot with mineral water and ice cubes.</p>
+              </div>
+              <div class="card__price">Rp 21.000</div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F5F5F5"></div>
+              <img src="Hot-Americano.jpg" alt="Hot Americano" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Hot Americano</h3>
+                <p class="card__desc">Espresso shot with hot mineral water.</p>
+              </div>
+              <div class="card__price">Rp 21.000</div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #E8D4C5"></div>
+              <img src="Americano3.jpg" alt="Berry Manuka" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Berry Manuka Americano</h3>
+                <p class="card__desc">Aromatic manuka honey and berry flavor with espresso.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F5F5F5"></div>
+              <img src="Malty-Latte.jpg" alt="Hot Manuka" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Hot Manuka Americano</h3>
+                <p class="card__desc">Classic Americano with premium Manuka honey.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 5 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #D6E4E1"></div>
+              <img src="Malty-Latte.jpg" alt="Peach Americano" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Triple Peach Americano</h3>
+                <p class="card__desc">Refreshing peach flavor combined with bold espresso.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION: Coffee -->
+      <div id="coffee" class="section-wrapper">
+        <h2 class="section-title">Coffee</h2>
+        <div class="product-grid">
+          <!-- Item 1 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #D1E2D6"></div>
+              <img src="Malty-Latte.jpg" alt="Aren Latte" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Aren Latte</h3>
+                <p class="card__desc">Espresso, fresh milk, and premium gula aren.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #D6E4E1"></div>
+              <img src="Malty-Latte.jpg" alt="Pandan Latte" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Pandan Latte</h3>
+                <p class="card__desc">Signature latte with aromatic pandan syrup.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #EAE0D5"></div>
+              <img src="Americano3.jpg" alt="Butterscotch" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Butterscotch Sea Salt Latte</h3>
+                <p class="card__desc">Creamy butterscotch, sea salt, and espresso.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #EAE0D5"></div>
+              <img src="Hot-Americano.jpg" alt="Iced Latte" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Latte</h3>
+                <p class="card__desc">Classic espresso with fresh milk.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 5 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F0EFE9"></div>
+              <img src="Malty-Latte.jpg" alt="Hot Latte" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Hot Café Latte</h3>
+                <p class="card__desc">Warm espresso with steamed milk.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+          <!-- Item 6 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #E4C8B5"></div>
+              <img src="Americano3.jpg" alt="Sunny Citra" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Sunny Citra Latte</h3>
+                <p class="card__desc">Zesty citrus notes with creamy latte.</p>
+              </div>
+              <div class="card__price">Rp 35.000</div>
+            </div>
+          </div>
+          <!-- Item 7 -->
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F0EFE9"></div>
+              <img src="Hot-Americano.jpg" alt="Caramel Praline" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Caramel Praline Macchiato</h3>
+                <p class="card__desc">Sweet caramel praline with bold espresso.</p>
+              </div>
+              <div class="card__price">Rp 33.000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION: Coffee of The Day -->
+      <div id="coffee-of-the-day" class="section-wrapper">
+        <h2 class="section-title">Coffee of The Day</h2>
+        <div class="product-grid">
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F0F0F0"></div>
+              <img src="Malty-Latte.jpg" alt="Iced Americano" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Iced Americano</h3>
+                <p class="card__desc">Special price for daily booster.</p>
+              </div>
+              <div class="card__price">Rp 15.000</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #F0F0F0"></div>
+              <img src="Hot-Americano.jpg" alt="Hot Americano" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Hot Americano</h3>
+                <p class="card__desc">Hot version of daily coffee.</p>
+              </div>
+              <div class="card__price">Rp 15.000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION: Foreveryone 1L -->
+      <div id="foreveryone-1l" class="section-wrapper">
+        <h2 class="section-title">Foreveryone 1L</h2>
+        <div class="product-grid">
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #D1E2D6"></div>
+              <img src="Americano3.jpg" alt="Aren Latte 1L" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Aren Latte 1L</h3>
+                <p class="card__desc">1 Liter bottle of our signature Aren Latte.</p>
+              </div>
+              <div class="card__price">Rp 85.000</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #D1E2D6"></div>
+              <img src="Malty-Latte.jpg" alt="Pandan Latte 1L" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Pandan Latte 1L</h3>
+                <p class="card__desc">1 Liter bottle of aromatic Pandan Latte.</p>
+              </div>
+              <div class="card__price">Rp 85.000</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #EAE0D5"></div>
+              <img src="Hot-Americano.jpg" alt="Classic Latte 1L" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Classic Latte 1L</h3>
+                <p class="card__desc">1 Liter bottle of classic Latte.</p>
+              </div>
+              <div class="card__price">Rp 79.000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION: Fore Deli -->
+      <div id="fore-deli" class="section-wrapper">
+        <h2 class="section-title">Fore Deli</h2>
+        <div class="product-grid">
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #333"></div>
+              <img src="Americano3.jpg" alt="Panini" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Beef Creeper Cheese Panini</h3>
+                <p class="card__desc">Savoury panini with beef and cheese.</p>
+              </div>
+              <div class="card__price">Rp 39.000</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #333"></div>
+              <img src="Malty-Latte.jpg" alt="Croissant" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Butter Croissant</h3>
+                <p class="card__desc">Flaky and buttery french pastry.</p>
+              </div>
+              <div class="card__price">Rp 24.000</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__image-box">
+              <div class="card__bg-overlay" style="background-color: #EAE0D5"></div>
+              <img src="Hot-Americano.jpg" alt="Aren Croissant" class="card__img">
+            </div>
+            <div class="card__info">
+              <div>
+                <h3 class="card__title">Aren Coconut Croissant</h3>
+                <p class="card__desc">Sweet twist on a classic croissant.</p>
+              </div>
+              <div class="card__price">Rp 29.000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Fore Coffee Replica by Fatkhur Royyan. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
